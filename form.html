@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>course registration form</h1>
+    <form action="" method="" autocomplete="" >
+        <fieldset>
+        <label for="ok">first name</label>
+        <input id="ok" type="text" placeholder="ex:jyothish" maxlength="20" minlength="5" required><br><br>
+        <label for="">surn name</label>
+        <input type="text" name="name"><br><br>
+        <label for="">mobile number</label>
+        <input type="tel" name="number" required><br><br>
+        <label for="">Email</label>
+        <input type="email" name="email" required><br><br>
+        <label for="">Password</label>
+        <input type="password" required minlength="5" maxlength="10"><br><br>
+        <label for="">Confirm Password</label>
+        <input type="Password" required><br><br>
+        <label for="">Date Of Birth</label>
+        <input type="date" name="DOB"><br><br>
+        <label for="">Age</label>
+        <input type="number" min="18" max="60"><br><br>
+        <label for="">Gender</label>
+        <input type="radio" name="Gender" value="M" checked>
+        <label for="">Male</label>
+        <input type="radio" name="Gender" value="F" readonly>
+        <label for="">Female</label>
+        <input type="radio" name="Gender" value="O">
+        <label for="">Others</label><br><br>
+        <label for="">Select Country</label>
+        <select name="country" id="">
+            <option value="">India</option>
+            <option value="">Australia</option>
+            <option value="">New Zealand</option>
+            <option value="">England</option>
+            <option value="">South Africa</option>
+        </select><br><br>
+        <label for="">Upload Picture</label>
+        <input type="file"><br><br>
+        </fieldset>
+        <input type="reset">
+        <button type="reset">clear</button>
+        <fieldset>
+            <legend>Course details</legend>
+            <label for="">select course</label>
+            <select name="course">
+                <option value="" selected >telugu</option>
+                <option value="" disabled>hindi</option>
+                <option value="">english</option>
+                <option value="">science</option>
+                <option value="">social</option>
+            </select><br><br>
+            <label for="" >Delivery mode</label>
+            <input type="checkbox">
+            <label for="">online</label>
+            <input type="checkbox">
+            <label for="">ofline</label><br><br>
+            <label for="">comments</label>
+            <textarea name="comments" rows="6" cols="40"></textarea><br><br>
+        </fieldset>
+        <input type="submit">
+        <input type="reset">
+    </form>
+</body>
+</html>
